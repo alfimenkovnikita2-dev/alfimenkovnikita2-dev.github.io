@@ -1,2 +1,26 @@
-# alfimenkovnikita2-dev.github.io
-Personal website of Nikita Alfimenkov
+# NIKITA ALFIMENKOV — сайт-портфолио
+
+Полная версия сайта для GitHub Pages. В архив включены все файлы, изображения и демо-проект Pizza Park.
+
+## ВАЖНО: как загрузить на GitHub
+
+GitHub Pages не распаковывает ZIP-архивы автоматически. Нельзя просто загрузить этот ZIP как один файл — сайт так не заработает.
+
+1. Распакуйте этот архив на компьютере.
+2. Откройте репозиторий `alfimenkov` на GitHub.
+3. Нажмите **Add file → Upload files**.
+4. Перетащите ВСЁ содержимое распакованной папки (включая папки `assets` и `demos`) в окно GitHub.
+5. Нажмите **Commit changes**. Если GitHub не принимает папки через выбор файлов, откройте распакованную папку в Проводнике и перетащите папки `assets` и `demos` прямо в окно браузера.
+
+Главный файл `index.html` должен оказаться в корне репозитория. Не загружайте ZIP как единственный файл.
+
+## Структура
+
+- `index.html` — главная страница
+- `styles.css` — стили
+- `app.js` — интерактивность
+- `config.js` — контакты
+- `assets/` — изображения
+- `demos/pizza-park/` — демо-сайт Pizza Park
+
+Для GitHub Pages выберите **Settings → Pages → Deploy from a branch → main → /(root)**.
